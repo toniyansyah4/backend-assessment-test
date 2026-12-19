@@ -13,4 +13,8 @@ npm-debug.log
 yarn-error.log
 .env.testing
 _ide_helper*.php
+
+!.env.example
+!.env.*.example
+.secrets/
 config.bat
